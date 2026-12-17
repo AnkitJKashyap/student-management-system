@@ -13,8 +13,11 @@ A full-stack web application to manage student records, built with Spring Boot a
 - Validation using @Valid and @Email
 
 ## Tech Stack
-**Backend:** Java, Spring Boot, Spring Data JPA, Hibernate, PostgreSQL, REST APIs
-**Frontend:** React.js, JavaScript, HTML5, CSS3, Axios
-**Tools:** Git, GitHub, Postman, Eclipse IDE, VS Code
+- **Backend:** Java, Spring Boot, Spring Data JPA, Hibernate, PostgreSQL, REST APIs
+- **Frontend:** React.js, JavaScript, HTML5, CSS3, Axios
+- **Tools:** Git, GitHub, Postman, Eclipse IDE, VS Code
 
+- 
 ## Project Structure
+- `student-backend/` - Spring Boot REST API
+- `student-frontend/` - React dashboard
