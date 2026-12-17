@@ -17,7 +17,6 @@ A full-stack web application to manage student records, built with Spring Boot a
 - **Frontend:** React.js, JavaScript, HTML5, CSS3, Axios
 - **Tools:** Git, GitHub, Postman, Eclipse IDE, VS Code
 
-- 
 ## Project Structure
 - `student-backend/` - Spring Boot REST API
 - `student-frontend/` - React dashboard
